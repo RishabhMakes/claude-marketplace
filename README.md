@@ -13,7 +13,7 @@ Or add it permanently to any project's `.claude/settings.json`:
 ```json
 {
   "extraKnownMarketplaces": {
-    "rishabh-marketplace": {
+    "rishabhs-bazaar": {
       "source": {
         "source": "github",
         "repo": "RishabhMakes/claude-marketplace"
