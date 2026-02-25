@@ -11,6 +11,17 @@
   },
   "plugins": [
     {
+      "name": "ui-sound-design",
+      "source": "./ui-sound-design",
+      "description": "Translate plain-English sound descriptions into working Web Audio API and Tone.js code for UI interactions — clicks, toggles, hovers, notifications, and more.",
+      "version": "1.0.0",
+      "author": {
+        "name": "dannyjpwilliams",
+        "homepage": "https://github.com/dannyjpwilliams/ui-sound-design-skill"
+      },
+      "repository": "https://github.com/dannyjpwilliams/ui-sound-design-skill"
+    },
+    {
       "name": "frontend-slides",
       "source": "./frontend-slides",
       "description": "Generate animated, self-contained HTML presentations from scratch or by converting PowerPoint files. Guides users through style discovery with visual previews across 12 curated presets.",
