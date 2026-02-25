@@ -1,0 +1,10 @@
+{
+  "name": "frontend-slides",
+  "description": "Generate animated, self-contained HTML presentations from scratch or by converting PowerPoint files. Guides users through style discovery with visual previews across 12 curated presets.",
+  "version": "1.0.0",
+  "author": {
+    "name": "zarazhangrui"
+  },
+  "repository": "https://github.com/zarazhangrui/frontend-slides",
+  "license": "MIT"
+}
