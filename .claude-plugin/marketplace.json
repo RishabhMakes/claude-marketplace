@@ -1,0 +1,13 @@
+{
+  "name": "rishabh-marketplace",
+  "owner": {
+    "name": "RishabhMakes",
+    "email": ""
+  },
+  "metadata": {
+    "description": "Personal marketplace for curated Claude Code skills, agents, hooks, and plugins — sourced from across the community and custom-built.",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": []
+}
