@@ -1,5 +1,5 @@
 {
-  "name": "rishabh-marketplace",
+  "name": "rishabhs-bazaar",
   "owner": {
     "name": "RishabhMakes",
     "email": ""
@@ -18,6 +18,17 @@
       "author": {
         "name": "RishabhMakes"
       }
+    },
+    {
+      "name": "ui-sound-design",
+      "source": "./ui-sound-design",
+      "description": "Translate plain-English sound descriptions into working Web Audio API and Tone.js code for UI interactions — clicks, toggles, hovers, notifications, and more.",
+      "version": "1.0.0",
+      "author": {
+        "name": "dannyjpwilliams",
+        "homepage": "https://github.com/dannyjpwilliams/ui-sound-design-skill"
+      },
+      "repository": "https://github.com/dannyjpwilliams/ui-sound-design-skill"
     },
     {
       "name": "frontend-slides",
