@@ -11,6 +11,15 @@
   },
   "plugins": [
     {
+      "name": "company-research-analyst",
+      "source": "./company-research-analyst",
+      "description": "Produce comprehensive company research reports from earnings calls, annual reports, and web sources. Covers business model, segments, customers, competitors, risks, and scenarios. No financials, no investment advice - pure business understanding.",
+      "version": "1.0.0",
+      "author": {
+        "name": "RishabhMakes"
+      }
+    },
+    {
       "name": "ui-sound-design",
       "source": "./ui-sound-design",
       "description": "Translate plain-English sound descriptions into working Web Audio API and Tone.js code for UI interactions — clicks, toggles, hovers, notifications, and more.",
